@@ -1,0 +1,99 @@
+/* Colores principales */
+:root {
+  --accent-green: #10b981;
+  --accent-purple: #8b5cf6;
+  --primary-hover: #3b146f;
+  --accent: #10b981;
+  --primary: #4d1b95;
+  --text: #0f172a;
+  --text-secondary: #334155;
+  --muted: #6b7280;
+  --bg: #ffffff;
+  --focus: #7c3aed;
+  ;
+  /* contraste máximo */
+  --border: #cbd5e1;
+  --bg-soft: #f1f5f9;
+  --bg-main: #ffffff;
+  --bg-soft: #f4f6f8;
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+}
+
+
+#app {
+  width: 100%;
+  /* Ahora ocupa el 100% de la pantalla */
+  /* max-width: 1280px;  <-- LO HEMOS BORRADO */
+  margin: 0 auto;
+
+}
+
+* {
+  font-family: sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+
+  button {
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+    /* Corta cualquier contenido que se salga por los lados */
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    /* Esto hace que la imagen baje debajo del texto */
+    text-align: center;
+    /* Centra el texto en móvil */
+  }
+}
+
+/* Estilos para validación de formularios */
+.error-message {
+  color: #ef4444;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.error-message i {
+  font-size: 0.75rem;
+}
+
+.error-small {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+}
+
+.char-counter {
+  color: #6b7280;
+  font-size: 0.75rem;
+  margin-top: 0.5rem;
+  text-align: right;
+}
+
+.char-warning {
+  color: #f59e0b;
+  font-weight: 500;
+}
