@@ -234,6 +234,3 @@ https://github.com/user-attachments/assets/3dec11a9-1db1-46d0-a8fd-026a85fd6ee7
 - Silvia Serra
 
 ---
-
-#   I n t e r n i a - - - P l a t a f o r m a - d e - p r a c t i c a s - p r o f e s i o n a l e s  
- 
